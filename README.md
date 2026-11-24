@@ -12,3 +12,5 @@ This repository contains all 24 capstone projects covering:
 - GitOps
 
 Author: P Srikant Kumar
+
+Repo link : https://github.com/PSrikantKumar/aws-devops-capstone.git
